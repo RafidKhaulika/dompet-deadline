@@ -1,0 +1,24 @@
+# Hasil build
+build/
+dist/
+out/
+*.class
+
+# Pustaka yang diunduh sendiri (lihat lib/README.md)
+lib/*.jar
+
+# Database pribadi tidak boleh ikut ke GitHub
+*.db
+*.db-journal
+*.sqlite
+
+# IDE dan sistem operasi
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Skrip bantu lokal (tidak ikut ke GitHub)
+commit-kode.bat
+tahap/
